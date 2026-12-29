@@ -31,9 +31,11 @@ In the past, I've built things with:
 | 2006-2016    | [PHP](https://en.wikipedia.org/wiki/PHP)               | with [MySQL](https://en.wikipedia.org/wiki/MySQL), [Drupal](https://en.wikipedia.org/wiki/Drupal), [CakePHP](https://en.wikipedia.org/wiki/CakePHP), [CodeIgniter](https://en.wikipedia.org/wiki/CodeIgniter), and [WordPress](https://en.wikipedia.org/wiki/WordPress)                                                                                                                                                                                            |
 | 2002-2009    | [Flash](https://en.wikipedia.org/wiki/Adobe_Flash)     | with [ActionScript](https://en.wikipedia.org/wiki/ActionScript) 2.0, and later 3.0                                                                                                                                                                                                                                                                                                                                                                                 |
 
-## 🎁 Open Source projects
+## 🤲 Open Source
 
-Software I've written and made freely available, for you:
+Software I've built and made freely available, for you.
+
+### 👷‍♂️ Projects
 
 | Project            | &nbsp;                                                                          | GitHub                                                                             |
 | ------------------ | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
@@ -48,13 +50,13 @@ Software I've written and made freely available, for you:
 | **sandboxes**      | A collection of sandboxes for quick experimentations                            | [github.com/joeljuca/sandboxes](https://github.com/joeljuca/sandboxes)             |
 | **SwissSchema**    | A Swiss Army knife for your [Ecto](https://github.com/elixir-ecto/ecto) schemas | [github.com/joeljuca/swiss_schema](https://github.com/joeljuca/swiss_schema)       |
 
-### ☮️ Open Source communities
+### ☮️ Communities
 
 I'm often active in the Open Source communities. Currently, I am active in:
 
 - [BEAM Community](https://github.com/beam-community) (co-maintainer)
-- [Elixir Brasil](https://t.me/elixirbr) (<em title="Community Manager">CM</em>)
-- [Elug CE](https://elug-ce.github.io) (founder & <em title="Community Manager">CM</em>)
-- [GURU-CE](https://guru-ce.github.io) (<em title="Community Manager">CM</em>)
+- [Elixir Brasil](https://t.me/elixirbr) (community manager)
+- [Elug CE](https://elug-ce.github.io) (founder & community manager)
+- [GURU-CE](https://guru-ce.github.io) (community manager)
 
 And I've also contributed in multiple roles to other communities in the past, like: HoraExtraJP, GrudePB, and Drupal CE, and CEPUG (Ceará PHP User Group).
