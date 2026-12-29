@@ -35,16 +35,18 @@ In the past, I've built things with:
 
 Software I've written and made freely available, for you:
 
-| Project                  | &nbsp;                                                                          | GitHub                                                                             |
-| ------------------------ | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **asdf-lambdapad**       | asdf plugin for [Lambdapad](https://lambdapad.com)                              | [github.com/lambdapad/asdf-lambdapad](https://github.com/lambdapad/asdf-lambdapad) |
-| **pi-kitani**            | pi extension for [Kitani AI](https://kitani.ai)                                 | [github.com/joeljuca/pi-kitani](https://github.com/joeljuca/pi-kitani)         |
-| **pi-maritaca**          | pi extension for [Maritaca AI](https://www.maritaca.ai)                         | [github.com/joeljuca/pi-maritaca](https://github.com/joeljuca/pi-maritaca)         |
-| **@joeljuca/pi-explabs** | pi extension for [Experiential Labs](https://www.experientiallabs.ai)           | [github.com/joeljuca/pi-explabs](https://github.com/joeljuca/pi-explabs)           |
-| **asdf-chicken**         | asdf plugin for [CHICKEN Scheme](https://www.call-cc.org)                       | [github.com/joeljuca/asdf-chicken](https://github.com/joeljuca/asdf-chicken)       |
-| **asdf-gambit**          | asdf plugin for [Gambit Scheme](http://gambitscheme.org)                        | [github.com/joeljuca/asdf-gambit](https://github.com/joeljuca/asdf-gambit)         |
-| **sandboxes**            | A collection of sandboxes for quick experimentations                            | [github.com/joeljuca/sandboxes](https://github.com/joeljuca/sandboxes)             |
-| **SwissSchema**          | A Swiss Army knife for your [Ecto](https://github.com/elixir-ecto/ecto) schemas | [github.com/joeljuca/swiss_schema](https://github.com/joeljuca/swiss_schema)       |
+| Project            | &nbsp;                                                                          | GitHub                                                                             |
+| ------------------ | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **pi-quebragalho** | pi extension for [Quebra-Galho](https://www.quebragalho.dev)                    | [github.com/joeljuca/pi-quebragalho](https://github.com/joeljuca/pi-quebragalho)   |
+| **asdf-lambdapad** | asdf plugin for [Lambdapad](https://lambdapad.com)                              | [github.com/lambdapad/asdf-lambdapad](https://github.com/lambdapad/asdf-lambdapad) |
+| **ifm-pi**         | pi extension for [IFM](https://ifm.ai)                                          | [github.com/joeljuca/ifm-pi](https://github.com/joeljuca/ifm-pi)                   |
+| **pi-kitani**      | pi extension for [Kitani AI](https://kitani.ai)                                 | [github.com/joeljuca/pi-kitani](https://github.com/joeljuca/pi-kitani)             |
+| **pi-maritaca**    | pi extension for [Maritaca AI](https://www.maritaca.ai)                         | [github.com/joeljuca/pi-maritaca](https://github.com/joeljuca/pi-maritaca)         |
+| **pi-explabs**     | pi extension for [Experiential Labs](https://www.experientiallabs.ai)           | [github.com/joeljuca/pi-explabs](https://github.com/joeljuca/pi-explabs)           |
+| **asdf-chicken**   | asdf plugin for [CHICKEN Scheme](https://www.call-cc.org)                       | [github.com/joeljuca/asdf-chicken](https://github.com/joeljuca/asdf-chicken)       |
+| **asdf-gambit**    | asdf plugin for [Gambit Scheme](http://gambitscheme.org)                        | [github.com/joeljuca/asdf-gambit](https://github.com/joeljuca/asdf-gambit)         |
+| **sandboxes**      | A collection of sandboxes for quick experimentations                            | [github.com/joeljuca/sandboxes](https://github.com/joeljuca/sandboxes)             |
+| **SwissSchema**    | A Swiss Army knife for your [Ecto](https://github.com/elixir-ecto/ecto) schemas | [github.com/joeljuca/swiss_schema](https://github.com/joeljuca/swiss_schema)       |
 
 ### ☮️ Open Source communities
 
